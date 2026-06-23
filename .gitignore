@@ -1,0 +1,19 @@
+# Build outputs
+**/bin/
+**/obj/
+**/dist/
+**/node_modules/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Environment
+.env
+appsettings.Development.json.local
+
+# OS
+Thumbs.db
+.DS_Store
